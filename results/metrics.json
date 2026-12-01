@@ -1,0 +1,26 @@
+{
+  "test_accuracy": 0.9929,
+  "macro_f1": 0.9929,
+  "weighted_f1": 0.9929,
+  "n_test": 992,
+  "per_class": {
+    "WithMask": {
+      "precision": 0.9958,
+      "recall": 0.9896,
+      "f1-score": 0.9927,
+      "support": 483.0
+    },
+    "WithoutMask": {
+      "precision": 0.9902,
+      "recall": 0.9961,
+      "f1-score": 0.9931,
+      "support": 509.0
+    }
+  },
+  "model": "MobileNetV2 (ImageNet) + GAP + Dropout + Dense; frozen then top-30 fine-tuned",
+  "image_size": 128,
+  "epochs_frozen": 5,
+  "epochs_fine_tune": 3,
+  "best_val_accuracy": 0.9987,
+  "train_minutes_cpu": 5.3
+}
